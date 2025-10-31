@@ -1,0 +1,68 @@
+
+/* global stayl */
+body {
+  background-color: #24353f;
+  font-family: sans-serif;
+}
+.group {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+a {
+        text-decoration: none;
+        color: white;
+}
+
+.form-control:focus {
+        box-shadow: none;
+}
+
+/* End global stayl */
+/* login */
+
+.login .login-about .login-caption h1{
+        color: #17A2B8;
+}
+
+
+.login .login-inputs .login-input {
+  background-color: transparent !important;
+  color: white !important;
+}
+.login .login-inputs ::placeholder {
+        color: #b3babf !important;
+} 
+.login .login-inputs .my-button {
+        border: 1px solid #17A2B8 !important;
+        color: #17A2B8;
+}
+.login .login-inputs .my-button:hover {
+        background-color: #17A2B8;
+        color: white;
+}
+.login .login-inputs .click:hover {
+        border-bottom: 2px solid white;
+}
+
+.login .login-about .login-inputs .text-success {
+        color: #28a745 !important;
+}
+
+.navbar {
+        background-color: #24353F;
+}
+.navbar .btn-color {
+        color: #b3babf;
+}
+.Welcome{
+        height: 92vh;
+}
+.Welcome .welcome-content h1 {
+        color: #17A2B8; 
+        font-size: 40px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-wrap: break-word;
+}
+
+
+
